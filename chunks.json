@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Section: OTHER\nSatvik Sharma\n/phone +91-8938081563 satvik.sharma.739@gmail.com satvik sharma /github satv24 /poll satviksh",
+    "section": "OTHER",
+    "page": 1
+  },
+  {
+    "text": "Section: EDUCATION\nCollege Name: Bangalore Institute of Technology 2022 – 2026\nDegree Name - B.E(Computer Science and Engineering(Internet of Things)) Bangalore, India\nCGPA - 7.8",
+    "section": "EDUCATION",
+    "page": 1
+  },
+  {
+    "text": "Section: COURSEWORK / SKILLS\n• Data Structures &\nAlgorithms\n• Operating Systems\n• Network Security\n• Database Management\nSystem (DBMS)\n• Artificial Intelligence\n• OOPS Concept\n• Web Development\n• Computer Networks",
+    "section": "COURSEWORK / SKILLS",
+    "page": 1
+  },
+  {
+    "text": "Section: EXPERIENCE\nSoftware Developer Intern Aug 2025 – Feb 2026\nImpact Analytics, Bangalore\n• Developed and optimized PostgreSQL stored procedures and standardized them across 14 client implementations,\nimproving maintainability and consistency.\n• Standardized stored procedure (SP) integrations using FastAPI, ensuring consistent API–database interactions across\nmultiple client deployments.\n• Optimized critical database queries, reducing execution time from 1.5 minutes to 30 seconds and improving overall\nsystem performance.\n• Debugged and enhanced API workflows, resolving data flow issues and improving backend reliability.",
+    "section": "EXPERIENCE",
+    "page": 1
+  },
+  {
+    "text": "Section: PROJECTS\nChef Claude | React, HuggingFace API, Javascript 04-2025\n• Developed a responsive web application that generates recipes based on user-input ingredients\nusing a Hugging Face language model for natural language generation.\n• Integrated Hugging Face Inference API to dynamically generate contextual recipes tailored to the provided\ningredients.\n• Implemented a search functionality for ingredients using binary search, optimizing the user\nexperience for large ingredient lists.\n• Built a clean and interactive user interface with React, including input handling, async API requests, and\nreal-time feedback.\n• Live site here\nCRUD API | NodeJS, Express, MongoDB 12-2024\n• Built a RESTful API using NodeJS and Express to perform Create, Read, Update, and Delete",
+    "section": "PROJECTS",
+    "page": 1
+  },
+  {
+    "text": "CRUD API | NodeJS, Express, MongoDB 12-2024\n• Built a RESTful API using NodeJS and Express to perform Create, Read, Update, and Delete\noperations on a MongoDB database.\n• Designed clean and modular route handlers and controller logic to ensure scalability and maintainability.\n• Used Mongoose for schema modeling and efficient interaction with the MongoDB database.\n• Tested endpoints using tools like Insomnia to ensure correctness and reliability.",
+    "section": "PROJECTS",
+    "page": 1
+  },
+  {
+    "text": "Section: TECHNICAL SKILLS\nLanguages: Python, C, C++, JavaScript, SQL, MySQL, PostgresSQL\nDeveloper Tools: VS Code, Intellij Idea Ultimate, Insomnia, Postman\nTechnologies/Frameworks: Linux, GitHub, ReactJS, NodeJS, ExpressJS, Git, MongoDb, FastAPI",
+    "section": "TECHNICAL SKILLS",
+    "page": 1
+  },
+  {
+    "text": "Section: EXTRACURRICULAR\nGDSC-Google Developer Student Club 2022–2023\nEvent Manager Bangalore\n• Organised tech events in college for the club",
+    "section": "EXTRACURRICULAR",
+    "page": 1
+  }
+]
